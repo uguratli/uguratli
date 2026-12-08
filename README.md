@@ -5,8 +5,8 @@
 <h1 align="center">Hi, I'm Uğur Atlı 👋</h1>
 
 <p align="center">
-  <b>Data Scientist & ML Engineer</b> · Former Theoretical High-Energy Physics Researcher (6D Supergravity & Cosmology)<br/>
-  <i>From 6D supergravity and theoretical high-energy physics to building semantic search, recommender engines, and NLP pipelines.</i>
+  <b>Data Scientist & ML Engineer</b> · Former Theoretical High-Energy Physics Researcher (Supergravity & Cosmology)<br/>
+  <i>From supergravity and theoretical high-energy physics to building semantic search, recommender engines, and NLP pipelines.</i>
 </p>
 
 <p align="center">
